@@ -15,3 +15,6 @@
 
 ## Map
 - https://goo.gl/maps/WxgQeMn3NSyrYT7M7
+
+## Readings
+- [函館の観光施設・商業施設等の営業状況のお知らせ](https://www.hakobura.jp/info/news/11301.html)
