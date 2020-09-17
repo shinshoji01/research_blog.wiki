@@ -27,3 +27,6 @@
   - 11:30-15:00, 17:00-21:30
 ## Map
 - https://goo.gl/maps/WxgQeMn3NSyrYT7M7
+
+## Readings
+- [函館観光なら外せない！「おすすめ＆人気観光スポット」まとめ28選](https://rtrp.jp/articles/7681/)
